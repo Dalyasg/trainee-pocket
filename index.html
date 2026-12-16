@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TraineePocket · Dalia Alotibi</title>
+<meta name="description" content="Installable mobile app (PWA) for trainees: today's sessions, check-in, focus timer and notes, offline.">
+<meta name="author" content="Dalia Alotibi">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20aria-hidden%3D%22true%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22rg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f3d0c1%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c98a74%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%235b3270%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232e1739%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20rx%3D%2246%22%20fill%3D%22url%28%23bg%29%22/%3E%3Cpath%20d%3D%22M70%2050%20Q128%2074%20128%20126%20H58%22%20fill%3D%22none%22%20stroke%3D%22url%28%23rg%29%22%20stroke-width%3D%2217%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2270%22%20cy%3D%2250%22%20r%3D%2212%22%20fill%3D%22%23f3d0c1%22/%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%22112%22%20r%3D%225%22%20fill%3D%22%23d9a38e%22%20opacity%3D%22.55%22/%3E%3Ccircle%20cx%3D%22157%22%20cy%3D%2288%22%20r%3D%226.5%22%20fill%3D%22%23d9a38e%22%20opacity%3D%22.8%22/%3E%3Ccircle%20cx%3D%22162%22%20cy%3D%2262%22%20r%3D%228.5%22%20fill%3D%22%23f3d0c1%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#2e1739"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes">
+
+</head>
+<body>
+<header class="brand">
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d0c1"/><stop offset="1" stop-color="#c98a74"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b3270"/><stop offset="1" stop-color="#2e1739"/></linearGradient></defs>
+<rect width="200" height="200" rx="46" fill="url(#bg)"/>
+<path d="M70 50 Q128 74 128 126 H58" fill="none" stroke="url(#rg)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="70" cy="50" r="12" fill="#f3d0c1"/>
+<circle cx="150" cy="112" r="5" fill="#d9a38e" opacity=".55"/>
+<circle cx="157" cy="88" r="6.5" fill="#d9a38e" opacity=".8"/>
+<circle cx="162" cy="62" r="8.5" fill="#f3d0c1"/>
+</svg>
+
+<div class="who"><b data-t="_name"></b><small>DALIA ALOTIBI · MOBILE APP</small></div>
+<div class="sp"></div>
+<button class="pill" id="langBtn" type="button">EN</button>
+</header>
+<main class="wrap">
+<div class="stagep">
+ <div class="pitch">
+  <h1 class="title" data-t="h1"></h1>
+  <p class="lead" data-t="lead"></p>
+  <ul><li data-t="f1"></li><li data-t="f2"></li><li data-t="f3"></li><li data-t="f4"></li></ul>
+  <p style="margin-top:16px;color:var(--mute);font-size:13px" data-t="inst"></p>
+ </div>
+ <div class="phone"><div class="screen">
+  <div class="notch"><i></i></div>
+  <div class="top"><small id="date"></small><h2 id="ttl"></h2></div>
+  <div class="pane" id="p0"><div style="font-size:13px;color:var(--mute)"><span data-t="att"></span> <b id="pc">0%</b></div><div class="prog"><i id="pb"></i></div><div id="list"></div></div>
+  <div class="pane" id="p1" hidden>
+    <div class="chips"><button class="pill" data-m="25">25</button><button class="pill" data-m="15">15</button><button class="pill" data-m="5">5</button></div>
+    <div class="ringw"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="9"/><circle id="arc" cx="60" cy="60" r="52" fill="none" stroke="url(#pg)" stroke-width="9" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="0"/><defs><linearGradient id="pg"><stop offset="0" stop-color="#c98a74"/><stop offset="1" stop-color="#f3d0c1"/></linearGradient></defs></svg><div class="lbl"><b id="clock">25:00</b><br><small id="sessions" style="color:var(--mute)"></small></div></div>
+    <div style="text-align:center"><button class="btn" id="go" data-t="start"></button> <button class="btn ghost" id="rs">↺</button></div>
+  </div>
+  <div class="pane" id="p2" hidden>
+    <div style="display:flex;gap:6px;margin-bottom:10px"><input id="nt" data-ph="ntph"><button class="btn" id="add">+</button></div>
+    <div id="notes"></div>
+  </div>
+  <nav class="tabbar"><button class="on" data-p="0"><b>📅</b><span data-t="tab0"></span></button><button data-p="1"><b>⏳</b><span data-t="tab1"></span></button><button data-p="2"><b>📝</b><span data-t="tab2"></span></button></nav>
+ </div></div>
+</div>
+
+</main>
+<footer class="brand">© <span id="yr"></span> <a href="https://github.com/Dalyasg">Dalia Alotibi</a> · <a href="https://dalia-alotibi.netlify.app" data-t="_site"></a></footer>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
